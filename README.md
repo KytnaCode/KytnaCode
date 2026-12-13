@@ -16,6 +16,6 @@ I'm a 18-year-old student interested in cloud-native development and scalable fa
 
 * I like playing videogames, my favorite ones are **Subnautica**, **Slime Rancher** 1 and 2, **The Binding Of Isaac: Repentance** and **Middle Earth: Shadows of War**.
 * I like to listen to *lo-fi* music while studying and coding.
-* I love, I really LOVE **Tho Owl House** and **My Little Witch Academy**.
+* I love, I really LOVE **The Owl House** and **My Little Witch Academy**.
 
 *I'm not a native speaker, sorry for any grammar errors.*
